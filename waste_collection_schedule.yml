@@ -1,6 +1,6 @@
 type: custom:trash-card
 entities:
-  - calendar.waste_collection_schedule_kreis_ludwigsburg
+  - calendar.kreis_ludwigsburg
 event_grouping: true
 sort: true
 next_days: 30
@@ -10,26 +10,32 @@ with_label: true
 color_mode: icon
 pattern:
   - type: custom
-    pattern: Papier
+    label: Altpapier
+    pattern: Altpapier
     color: green
     icon: mdi:newspaper
   - type: custom
-    pattern: Restm
+    label: Restmüll
+    pattern: Restmüllbehälter
     color: grey
     icon: mdi:trash-can
   - type: custom
-    pattern: Biom
+    label: Biomüll
+    pattern: Biomüllbehälter
     color: brown
     icon: mdi:flower
   - type: custom
-    pattern: Gelbe Tonne
+    label: Wertstoffe
+    pattern: Wertstoffe
     color: yellow
     icon: mdi:recycle
   - type: custom
+    label: Glas
     pattern: Glas
     color: blue
     icon: mdi:glass-wine
   - type: custom
-    pattern: Schadstoffmobil
+    label: Problemstoff
+    pattern: Problemstoff
     color: orange
     icon: mdi:truck-alert-outline
