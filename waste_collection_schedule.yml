@@ -3,7 +3,7 @@ entities:
   - calendar.kreis_ludwigsburg
 event_grouping: true
 sort: true
-next_days: 30
+next_days: 365
 items_per_row: 1
 refresh_rate: 60
 with_label: true
